@@ -54,7 +54,7 @@
 ### [Octicons][octicons]
 > GitHub's icons. / ([repo][octicons]) / ([website](https://octicons.github.com))
 
-**Code Point Ranges:** `f400`-`f505`,`2665`,`26A1`,`f4a9`
+**Code Point Ranges:** `f400`-`f4a9`,`2665`,`26A1`
 
 #### [:mag: :bookmark_tabs: See set on the NerdFonts.com Website](http://nerdfonts.com/?set=nf-oct-#cheat-sheet)*
 
