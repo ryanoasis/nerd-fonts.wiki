@@ -100,6 +100,40 @@
 
 #### [:mag: :bookmark_tabs: See set on the NerdFonts.com Website](http://nerdfonts.com/?set=nf-code-#cheat-sheet)
 
+# Overview
+
+The following table shows how the glyph sets are relocated to different code points.
+It is sorted by Nerd Font (target) code point.
+
+For comparison the [Private Use Areas](https://en.wikipedia.org/wiki/Unicode_block) are `e000` - `f8ff`, `f0000` - `fffff`, and `100000` - `10ffff`.
+
+| Glyph Set | original if different | location in Nerd Font | rough area |
+|---|---|---|---|
+| IEC Power Symbols | - | `23fb` - `23fe` | `23` |
+| Octicons | - | `2665` | `26` |
+| Octicons | - | `26a1` | `26` |
+| IEC Power Symbols | - | `2b58` | `2b` |
+| Pomicons | - | `e000` - `e00a` | `e0` |
+| Powerline | - | `e0a0` - `e0a2` | `e0` |
+| Powerline Extra | - | `e0a3` | `e0` |
+| Powerline | - | `e0b0` - `e0b3` | `e0` |
+| Powerline Extra | - | `e0b4` - `e0c8` | `e0` |
+| Powerline Extra | - | `e0ca` | `e0` |
+| Powerline Extra | - | `e0cc` - `e0d4` | `e0` |
+| Font Awesome Extension | `e000` - `e0a9` | `e200` - `e2a9` | `e2` |
+| Weather Icons | `f000` - `f0eb` | `e300` - `e3eb` | `e3` |
+| Seti-UI + Custom | - | `e5fa` - `e631` | `e6` |
+| Devicons | `e600` - `e6c5` | `e700` - `e7c5` | `e7` |
+| Codicons | - | `ea60` - `ebeb` | `ea` - `eb` |
+| Font Awesome | - | `f000` - `f2e0` | `f0` - `f2` |
+| Font Logos | `f100` - `f12d` | `f300` - `f32d` | `f3` |
+| Octicons | `f000` - `f105` `*` | `f400` - `f4a8` | `f4` |
+| Octicons | `f27c` | `f4a9` | `f4` |
+| Material Design | `f001` - `f847` | `f500` - `fd46` | `f5` - `fd` |
+
+
+_`*`: Original has unused codepoints in the range that we remove._
+
 <!--
 Repo References
 -->
