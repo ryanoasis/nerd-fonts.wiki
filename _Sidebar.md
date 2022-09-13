@@ -14,7 +14,6 @@
 ### [Codepoint Conflicts](https://github.com/ryanoasis/nerd-fonts/wiki/Codepoint-Conflicts)
 
 * [Octicons & Font Awesome](https://github.com/ryanoasis/nerd-fonts/wiki/Codepoint-Conflicts#octicons--font-awesome)
-* [Font Linux & Font Awesome](https://github.com/ryanoasis/nerd-fonts/wiki/Codepoint-Conflicts#font-linux--font-awesome)
 
 ### [Project Purpose](https://github.com/ryanoasis/nerd-fonts/wiki/Project-Purpose)
 
