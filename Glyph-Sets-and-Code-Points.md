@@ -126,7 +126,7 @@ For comparison the [Private Use Areas](https://en.wikipedia.org/wiki/Unicode_blo
 | Devicons | `e600` - `e6c5` | `e700` - `e7c5` | `e7` |
 | Codicons | - | `ea60` - `ebeb` | `ea` - `eb` |
 | Font Awesome | - | `f000` - `f2e0` | `f0` - `f2` |
-| Font Logos | `f100` - `f12d` | `f300` - `f32d` | `f3` |
+| Font Logos | - | `f300` - `f32f` | `f3` |
 | Octicons | `f000` - `f105` `*` | `f400` - `f4a8` | `f4` |
 | Octicons | `f27c` | `f4a9` | `f4` |
 | Material Design | `f001` - `f847` | `f500` - `fd46` | `f5` - `fd` |
