@@ -16,10 +16,13 @@ Download provided `.sh` files from [bin/scripts/lib/](https://github.com/ryanoas
 - `i_fa.sh` - Font Awesome (675 icons, 111 aliases)
 - `i_fae.sh` - Font Awesome Extension (170 icons)
 - `i_iec.sh` - IEC Power Symbols (5 icons)
-- `i_linux.sh` - Font Linux (20 icons)
+- `i_logos.sh` - Font Logos (48 icons)
 - `i_oct.sh` - Octicons (172 icons)
 - `i_ple.sh` - Powerline Extra Symbols (37 icons, 2 aliases, 16 does not have an established name)
 - `i_pom.sh` - Pomicons (11 icons)
+- `i_weather.sh` - Weather Icons (228 icons)
+- `i_material.sh`- Material Design Icons (2119 icons)
+- `i_cod.sh` - Codicons (388 icons)
 - `i_seti.sh` - Seti-UI + Custom (50 icons, 2 aliases, 5 does not have an established name)
 
 Then `source` the required file(s) and output `$i_*` variables to see icons:
@@ -31,7 +34,7 @@ echo $i_oct_heart
 # ♥
 ```
 
-**NOTE:** You have to use one of the Nerd Fonts to see correct icons for some icon sets (Devicons, Font Awesome Extension, Font Linux), but other sets should work with their standard fonts too.
+**NOTE:** You have to use one of the Nerd Fonts to see correct icons for some icon sets (Devicons, Font Awesome Extension), but other sets should work with their standard fonts too.
 
 <!--
 Repo References
@@ -44,7 +47,7 @@ Repo References
 [font-material-design-icons]:https://github.com/Templarian/MaterialDesign
 [font-weather]:https://github.com/erikflowers/weather-icons
 [octicons]:https://github.com/primer/octicons
-[font-linux]:https://github.com/Lukas-W/font-logos
+[font-logos]:https://github.com/Lukas-W/font-logos
 [gabrielelana-pomicons]:https://github.com/gabrielelana/pomicons
 [Seti-UI]:https://atom.io/themes/seti-ui
 [ryanoasis-powerline-extra-symbols]:https://github.com/ryanoasis/powerline-extra-symbols
