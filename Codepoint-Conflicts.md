@@ -12,6 +12,6 @@
 
 ### New Codepoints
 
-* Present in the default 'complete' set of patched fonts
+* In all patched fonts
 
 ![image](https://raw.githubusercontent.com/wiki/ryanoasis/nerd-fonts/screenshots/v1.0.x/fontforge-glyph-set-octicons.png)
