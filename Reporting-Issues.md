@@ -1,5 +1,5 @@
 <h1 align="center">
-	<img src="https://raw.githubusercontent.com/ryanoasis/nerd-fonts/master/images/nerd-fonts-logo.svg?sanitize=true" alt="Nerd Fonts" />
+	<img src="https://raw.githubusercontent.com/ryanoasis/nerd-fonts/HEAD/images/nerd-fonts-logo.svg?sanitize=true" alt="Nerd Fonts" />
 </h1>
 
 ## First Steps
@@ -21,5 +21,5 @@
 
 [issues]: https://github.com/ryanoasis/nerd-fonts/issues
 [latest-release]: https://github.com/ryanoasis/nerd-fonts/releases/latest
-[Issue Template]: https://github.com/ryanoasis/nerd-fonts/blob/master/.github/ISSUE_TEMPLATE.md
+[Issue Template]: https://github.com/ryanoasis/nerd-fonts/blob/-/.github/ISSUE_TEMPLATE.md
 [Gitter Chat]: https://gitter.im/ryanoasis/nerd-fonts

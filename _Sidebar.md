@@ -22,9 +22,9 @@
 ### [Development Guide](https://github.com/ryanoasis/nerd-fonts/wiki/Development-Guide)
 
 * [Contributor Developer Setup](https://github.com/ryanoasis/nerd-fonts/wiki/Contributor-Developer-Setup)
-* [Contributing Guide](https://github.com/ryanoasis/nerd-fonts/blob/master/contributing.md)
+* [Contributing Guide](https://github.com/ryanoasis/nerd-fonts/blob/-/contributing.md)
 * [Development Workflow](https://github.com/ryanoasis/nerd-fonts/wiki/Development-Workflow)
 * [Release Workflow](https://github.com/ryanoasis/nerd-fonts/wiki/Release-Workflow)
-* [Pull Request Template](https://github.com/ryanoasis/nerd-fonts/blob/master/.github/PULL_REQUEST_TEMPLATE.md)
+* [Pull Request Template](https://github.com/ryanoasis/nerd-fonts/blob/-/.github/PULL_REQUEST_TEMPLATE.md)
 
 ### [Real World Mentions & Usage (Sightings)](https://github.com/ryanoasis/nerd-fonts/wiki/Real-World-Mentions-&-Usage-(Sightings))

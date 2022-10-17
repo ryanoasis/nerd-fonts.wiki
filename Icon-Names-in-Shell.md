@@ -1,5 +1,5 @@
 <h1 align="center">
-	<img src="https://raw.githubusercontent.com/ryanoasis/nerd-fonts/master/images/nerd-fonts-logo.svg?sanitize=true" alt="Nerd Fonts" />
+	<img src="https://raw.githubusercontent.com/ryanoasis/nerd-fonts/HEAD/images/nerd-fonts-logo.svg?sanitize=true" alt="Nerd Fonts" />
 </h1>
 
 :mag: :mag: You can now search for glyphs easily on [NerdFonts.com][Cheat Sheet] via the [Cheat Sheet][]
@@ -9,7 +9,7 @@
 
 # Icon Names in Shell
 
-Download provided `.sh` files from [bin/scripts/lib/](https://github.com/ryanoasis/nerd-fonts/blob/master/bin/scripts/lib/) directory somewhere, recommended locations are `~/.local/share/fonts/` or `~/bin/`.
+Download provided `.sh` files from [bin/scripts/lib/](https://github.com/ryanoasis/nerd-fonts/blob/-/bin/scripts/lib/) directory somewhere, recommended locations are `~/.local/share/fonts/` or `~/bin/`.
 
 - `i_all.sh` - helper to load all files you've downloaded at once
 - `i_dev.sh` - Devicons (198 icons, 8 does not have an established name)

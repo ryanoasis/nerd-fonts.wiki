@@ -1,5 +1,5 @@
 <h1 align="center">
-	<img src="https://raw.githubusercontent.com/ryanoasis/nerd-fonts/master/images/nerd-fonts-logo.svg?sanitize=true" alt="Nerd Fonts" />
+	<img src="https://raw.githubusercontent.com/ryanoasis/nerd-fonts/HEAD/images/nerd-fonts-logo.svg?sanitize=true" alt="Nerd Fonts" />
 </h1>
 
 In general Patched Fonts are not necessary required, because several systems support [font substitution](https://en.wikipedia.org/wiki/Font_substitution) and/or [Fallback fonts](https://en.wikipedia.org/wiki/Fallback_font)
@@ -28,4 +28,4 @@ Adapted from @sharkusk's issue, for complete context see: https://github.com/rya
 
 Leveraging Fontconfig
 
-see: https://github.com/ryanoasis/nerd-fonts/blob/master/10-nerd-font-symbols.conf
+see: https://github.com/ryanoasis/nerd-fonts/blob/-/10-nerd-font-symbols.conf

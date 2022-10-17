@@ -1,12 +1,12 @@
 <h1 align="center">
-	<img src="https://raw.githubusercontent.com/ryanoasis/nerd-fonts/master/images/nerd-fonts-logo.svg?sanitize=true" alt="Nerd Fonts" />
+	<img src="https://raw.githubusercontent.com/ryanoasis/nerd-fonts/HEAD/images/nerd-fonts-logo.svg?sanitize=true" alt="Nerd Fonts" />
 </h1>
 
 ## Release Workflow
 
 ### `Merge latest PRs`
-- Merge latest Pull Requests into `master` that are for the latest milestone
-- Pull Requests and Bug Fixes go directly into `master` after basic testing
+- Merge latest Pull Requests into the default branch that are for the latest milestone
+- Pull Requests and Bug Fixes go directly into the default branch after basic testing
 
 ### `Run release script`
 - Change to scripts dir (@todo fix reliance on dir)
@@ -41,8 +41,8 @@
   - Fixed xyz (fixes #101) (PR #101 @someone)
   - ...
 ```
-- see diff comparison from last release vs master to ensure nothing is missed: `https://github.com/ryanoasis/nerd-fonts/compare/latest-release-branch...master`
-  - e.g. https://github.com/ryanoasis/nerd-fonts/compare/1.0.0...master
+- see diff comparison from last release vs default branch to ensure nothing is missed: `https://github.com/ryanoasis/nerd-fonts/compare/latest-release-branch...HEAD`
+  - e.g. https://github.com/ryanoasis/nerd-fonts/compare/1.0.0...HEAD
 
 ### `Update the Sankey Diagram (if glyph changes)`
 
@@ -132,7 +132,7 @@ Nerd Fonts [2119] Material Design
 - Update the [download links](https://github.com/ryanoasis/nerd-fonts/blob/gh-pages/_posts/2017-01-03-downloads.md)
   - If there are new fonts add the new links
 - Update the [release notes](https://github.com/ryanoasis/nerd-fonts/blob/gh-pages/_posts/2017-01-06-release.md)
-  - Insert new release notes from [changelog](https://github.com/ryanoasis/nerd-fonts/blob/master/changelog.md) to the top
+  - Insert new release notes from [changelog](https://github.com/ryanoasis/nerd-fonts/blob/-/changelog.md) to the top
   - Remove 'open' attribute from previous release container div
 
 ## Ad hoc updating of the Glyph-only fonts
@@ -144,7 +144,7 @@ Nerd Fonts [2119] Material Design
 <!-- links -->
 
 [pulls]: https://github.com/ryanoasis/nerd-fonts/pulls
-[Features Section]: https://github.com/ryanoasis/nerd-fonts/blob/master/readme.md#features
-[Combinations Section]: https://github.com/ryanoasis/nerd-fonts/blob/master/readme.md#combinations
-[Patched Fonts]: https://github.com/ryanoasis/nerd-fonts/blob/master/readme.md#patched-fonts
+[Features Section]: https://github.com/ryanoasis/nerd-fonts/blob/-/readme.md#features
+[Combinations Section]: https://github.com/ryanoasis/nerd-fonts/blob/-/readme.md#combinations
+[Patched Fonts]: https://github.com/ryanoasis/nerd-fonts/blob/-/readme.md#patched-fonts
 [website]: https://nerdfonts.com

@@ -1,5 +1,5 @@
 <h1 align="center">
-	<img src="https://raw.githubusercontent.com/ryanoasis/nerd-fonts/master/images/nerd-fonts-logo.svg?sanitize=true" alt="Nerd Fonts" />
+	<img src="https://raw.githubusercontent.com/ryanoasis/nerd-fonts/HEAD/images/nerd-fonts-logo.svg?sanitize=true" alt="Nerd Fonts" />
 </h1>
 
 
@@ -14,7 +14,7 @@
 0. [Why do some of the fonts names appear incorrect or appear to have typos?](#why-do-some-of-the-fonts-names-appear-incorrect-or-appear-to-have-typos)
 0. [What do these acronym variations in the font name mean: `LG`, `L`, `M`, `S`, `DZ`, `SZ`?](#what-do-these-acronym-variations-in-the-font-name-mean-lg-l-m-s-dz-sz)
 0. [Why isn't my favorite font included (already patched)?](#why-isnt-my-favorite-font-included)
-0. [Error: munmap_chunk(): invalid pointer](#munmap_chunk-invalid-pointer)
+0. [Error: munmap\_chunk(): invalid pointer](#munmap_chunk-invalid-pointer)
 0. [segmentation fault running patcher](#segmentation-fault-running-python-patcher)
 
 ---
