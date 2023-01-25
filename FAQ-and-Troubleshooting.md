@@ -56,7 +56,13 @@ Once you narrow down your font choice of family (`Droid Sans`, `Inconsolata`, et
 
 ```sh
 echo $'\ue62b'
+echo "5 digit codes: \Uf0004"
+printf "or use printf instead of echo"
 ```
+
+If `echo` or `printf` can do `\u` or `\U` depends on your concrete shell.
+
+On linux you can enter unicodes directly with the key sequence `ctrl`-`shift`-`u` `f` `0` `0` `0` `4` `enter` (example for `f0004`).
 
 ## Why do the glyphs look small, squished, or not full width?
 
