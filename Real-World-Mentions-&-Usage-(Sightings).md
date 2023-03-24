@@ -23,12 +23,12 @@ Real World mentions and usage of the Nerd Fonts project.
 
 ## Blog Posts
 
-* [Revamp your Mac OSX terminal experience](http://blog.gabrielfortuna.net/revamp-your-mac-osx-terminal-experience/)
-* [Terminal Development That Doesn't Suck (Google Cached)](http://webcache.googleusercontent.com/search?q=cache:cg2MkMCh-7EJ:kevindiale.com/terminal-development-that-doesnt-suck/+&cd=2&hl=en&ct=clnk&gl=us)
+* [Revamp your Mac OSX terminal experience (Web archive)](https://web.archive.org/web/20190508163338/http://blog.gabrielfortuna.net:80/revamp-your-mac-osx-terminal-experience/)
+* [Terminal Development That Doesn't Suck (Web archive)](https://web.archive.org/web/20161028091320/http://kevindiale.com/terminal-development-that-doesnt-suck/)
 * [iOS Dev Setup: Customize your terminal](https://medium.com/jen-hamilton/ios-dev-setup-customize-your-terminal-6048e7a43041)
-* [Introduction to the world of ricing](https://zoug.me/introduction-to-ricing/)
+* [Introduction to the world of ricing (Web archive)](https://web.archive.org/web/20161227200933/https://zoug.me/introduction-to-ricing/)  <!-- alternative: https://archive.ph/7KjaK -->
 * [Fishing with Bob The Fish](https://blog.devopscomplete.com/fishing-with-bob-the-fish-2decd3a2f87)
-* [Ricty + Powerline + NERDFonts](http://do.kalaclism.com/items/6789873727d34f38b71ff1c0143b5fc6)
+* [Ricty + Powerline + NERDFonts (Web archive)](https://web.archive.org/web/20170203145426/http://do.kalaclism.com/items/6789873727d34f38b71ff1c0143b5fc6)
 * [Ricty + Powerline + NERD Fonts](http://notes.nyarla.net/items/98958c4cb249465aa0abc6dd7764c220)
 * [Decorate NERDTree](http://pueue.com/2017-beautify_nerdtree/)
 * [安装Vim插件vim-airline](http://www.jianshu.com/p/310368097c75)
