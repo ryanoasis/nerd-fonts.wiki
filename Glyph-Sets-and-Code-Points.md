@@ -100,15 +100,15 @@ For comparison the [Private Use Areas](https://en.wikipedia.org/wiki/Unicode_blo
 | Powerline Extra | - | `e0ca` | `e0` |
 | Powerline Extra | - | `e0cc` - `e0d4` | `e0` |
 | Font Awesome Extension | `e000` - `e0a9` | `e200` - `e2a9` | `e2` |
-| Weather Icons | `f000` - `f0eb` | `e300` - `e3e3` | `e3` |
+| Weather Icons | `f000` - `f0eb` `*` | `e300` - `e3e3` | `e3` |
 | Seti-UI + Custom | - | `e5fa` - `e6a6` | `e6` |
 | Devicons | `e600` - `e6c5` | `e700` - `e7c5` | `e7` |
 | Codicons | - | `ea60` - `ebeb` | `ea` - `eb` |
 | Font Awesome | - | `f000` - `f2e0` | `f0` - `f2` |
 | Font Logos | - | `f300` - `f32f` | `f3` |
-| Octicons | `f000` - `f105` `*` | `f400` - `f532` | `f4` - `f5` |
+| Octicons | `f000` - `f305` `*` | `f400` - `f532` | `f4` - `f5` |
 | ~Material Design~ | `f001` - `f847` | `f500` - `fd46` | `f5` - `fd` |
-| Material Design | `f0001`-`f1af0` | `f0001`-`f1af0` | `f00` - `f10` |
+| Material Design | - | `f0001`-`f1af0` | `f00` - `f10` |
 
 
 _`*`: Original has unused codepoints in the range that we remove._
