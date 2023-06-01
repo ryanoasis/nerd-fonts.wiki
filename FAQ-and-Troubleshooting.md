@@ -16,6 +16,7 @@
 0. [Why isn't my favorite font included (already patched)?](#why-isnt-my-favorite-font-included)
 0. [Error: munmap\_chunk(): invalid pointer](#munmap_chunk-invalid-pointer)
 0. [segmentation fault running patcher](#segmentation-fault-running-python-patcher)
+0. [Font patching debugging](#font-patching-debugging)
 
 ---
 
@@ -165,3 +166,18 @@ Original Issue Reference: [`#8`][issue-8]
 [issue-37]:https://github.com/ryanoasis/nerd-fonts/issues/37
 [issue-8]:https://github.com/ryanoasis/nerd-fonts/issues/8
 [issue-8-1]:https://github.com/ryanoasis/nerd-fonts/issues/8#issuecomment-106804334
+
+
+## Font patching debugging
+
+### Issue
+
+The font you patched is looking having some issues.
+
+### Solution
+
+1. You did take a backup of your old patched font before patching it again, didn't you?
+1. Look at the output of `font-patcher` after adding `--debug 2`. Is there anything there that hints to the issue you are experiencing?
+1. Copy and paste (as text) the strange icon into a [unicode to codepoint converter](https://onlinetools.com/unicode/convert-unicode-to-code-points). Then, search which font provides the glyph for that codepoint `fc-list :charset=xxxx` with `xxxx` being the 4 digit hexadecimal codepoint you found from the above. This will tell you where the glyph is coming from.
+1. [nerdfix](https://github.com/loichyan/nerdfix) might be helpful. Although, fixing upstream is always better.
+1. Make sure that whatever is using the glyph has updated to the same version of Nerd Fonts that you are using. If not, they might be using deprecated glyph.
