@@ -6,6 +6,7 @@
 * [Reporting Issues](https://github.com/ryanoasis/nerd-fonts/wiki/Reporting-Issues)
 * [Gitter Chat](https://gitter.im/ryanoasis/nerd-fonts)
 * [Terminal Emulators](https://github.com/ryanoasis/nerd-fonts/wiki/Terminal-Emulators)
+* [Script Options](https://github.com/ryanoasis/nerd-fonts/wiki/ScriptOptions)
 
 ### [Glyph Sets & Codepoints](https://github.com/ryanoasis/nerd-fonts/wiki/Glyph-Sets-and-Code-Points)
 ### [Icon Names in Shell](https://github.com/ryanoasis/nerd-fonts/wiki/Icon-Names-in-Shell)
