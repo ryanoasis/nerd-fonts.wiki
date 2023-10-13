@@ -30,9 +30,11 @@ Being its own project and repository adds a lot of benefits besides just separat
 
 # Help
 
-* [FAQ](https://github.com/ryanoasis/nerd-fonts/wiki/FAQ-and-Troubleshooting)
-* [Screenshots](wiki/screenshots)
-* [Reporting Issues](wiki/Reporting-Issues)
+* [FAQ & Troubleshooting](https://github.com/ryanoasis/nerd-fonts/wiki/FAQ-and-Troubleshooting)
+* [Reporting Issues](https://github.com/ryanoasis/nerd-fonts/wiki/Reporting-Issues)
+* [Gitter Chat](https://gitter.im/ryanoasis/nerd-fonts)
+* [Terminal Emulators](https://github.com/ryanoasis/nerd-fonts/wiki/Terminal-Emulators)
+* [Script Options](https://github.com/ryanoasis/nerd-fonts/wiki/ScriptOptions)
 
 
 # Resources
