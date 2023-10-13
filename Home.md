@@ -34,7 +34,7 @@ Being its own project and repository adds a lot of benefits besides just separat
 * [Reporting Issues](https://github.com/ryanoasis/nerd-fonts/wiki/Reporting-Issues)
 * [Gitter Chat](https://gitter.im/ryanoasis/nerd-fonts)
 * [Terminal Emulators](https://github.com/ryanoasis/nerd-fonts/wiki/Terminal-Emulators)
-* [Script Options](https://github.com/ryanoasis/nerd-fonts/wiki/ScriptOptions)
+* Script `font-patcher` [options explained](https://github.com/ryanoasis/nerd-fonts/wiki/ScriptOptions)
 
 
 # Resources
