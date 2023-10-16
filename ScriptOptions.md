@@ -336,6 +336,8 @@ In some very rare cases the <code>xAvgCharWidth</code> is important to keep. Pat
 <br/>
 Just specifying the option without number will use the 'old' western-centric algorithm to calculate the
 average x width (which ignores our added icons). But you can also specify a concrete number.
+<br>
+See for example <a href="https://github.com/ryanoasis/nerd-fonts/issues/522">Issue 522</a>.
 </details>
 
 <details><summary>
