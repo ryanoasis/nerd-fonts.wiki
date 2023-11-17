@@ -300,13 +300,13 @@ estimate. If that is wrong you can force another metric to be used. Use <code>--
 </details>
 
 <details><summary>
-<code>  --name MODE-OR-NAME     </code><i>Specify naming source ('full', 'postscript', or concrete free name-string)</i>
+<code>  --name MODE-OR-NAME     </code><i>Specify naming source ('full', 'postscript', 'filename', or concrete free name-string)</i>
 </summary>
 The <code>font-patcher</code> has to find out the name and the weight and style of the font. That can be challenging and the
 script tries to guess which is best.
 <br/>
-If the naming of the patched font is unsatisfactory you can specify the naming source here (either the FullName
-or the PostscriptName).
+If the naming of the patched font is unsatisfactory you can specify the naming source here (the FullName,
+the PostscriptName, or try parsinging the filename).
 <br/>
 If all fails you can specify a free string here that is used as naming source and parsed.
 </details>
