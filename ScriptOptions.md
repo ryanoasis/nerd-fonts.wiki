@@ -2,10 +2,10 @@
 
 ![](https://github.com/ryanoasis/nerd-fonts/raw/master/images/nerd-fonts-patcher-logo.png)
 
-This explains the `font-patcher` command line options for version `v3.0.2-79 (4.6.0)`.
+This explains the `font-patcher` command line options for version `v3.0.2-168 (4.7.2)`.
 
 ```
-Nerd Fonts Patcher v3.0.2-79 (4.6.0) (ff 20230101)
+Nerd Fonts Patcher v3.0.2-168 (4.7.2) (ff 20230101)
 usage: font-patcher [-h] [-v] [-s] [--variable-width-glyphs] [--debug [{0,1,2,3}]] [-q] [--careful]
                     [-ext EXTENSION] [-out OUTPUTDIR] [--makegroups [{-1,0,1,2,3,4,5,6}]] [-c]
                     [--codicons] [--fontawesome] [--fontawesomeext] [--fontlogos] [--material]
