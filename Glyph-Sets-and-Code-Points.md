@@ -9,11 +9,11 @@
 
 # Glyph Sets
 
-_As of v3.0.0_
+_As of v3.1.0_
 
 ### Seti-UI + Custom
 * Based off of [Seti-UI] Icomoon with extra custom glyphs.
-* Code Point Ranges: `e5fa`-`e6ac`
+* Code Point Ranges: `e5fa`-`e6b1`
 * See on [cheat sheet](http://nerdfonts.com/?set=nf-custom-#cheat-sheet)
 
 ### [Devicons][vorillaz-devicons]
@@ -62,7 +62,7 @@ _As of v3.0.0_
 
 ### [Font Logos][font-linux] (Formerly [Font Linux][font-linux])
 * Font-logos is an icon font containing logos of popular linux distributions and other open source software for inclusion in websites. / ([repo][font-linux])
-* Code Point Ranges: `f300`-`f32f`
+* Code Point Ranges: `f300`-`f372`
 * See on [cheat sheet](http://nerdfonts.com/?set=nf-linux-#cheat-sheet)
 
 ### [Pomicons][gabrielelana-pomicons]
@@ -101,11 +101,11 @@ For comparison the [Private Use Areas](https://en.wikipedia.org/wiki/Unicode_blo
 | Powerline Extra | - | `e0cc` - `e0d4` | `e0` |
 | Font Awesome Extension | `e000` - `e0a9` | `e200` - `e2a9` | `e2` |
 | Weather Icons | `f000` - `f0eb` `*` | `e300` - `e3e3` | `e3` |
-| Seti-UI + Custom | - | `e5fa` - `e6a6` | `e6` |
+| Seti-UI + Custom | - | `e5fa` - `e6b1` | `e6` |
 | Devicons | `e600` - `e6c5` | `e700` - `e7c5` | `e7` |
 | Codicons | - | `ea60` - `ebeb` | `ea` - `eb` |
 | Font Awesome | - | `f000` - `f2e0` | `f0` - `f2` |
-| Font Logos | - | `f300` - `f32f` | `f3` |
+| Font Logos | - | `f300` - `f372` | `f3` |
 | Octicons | `f000` - `f305` `*` | `f400` - `f532` | `f4` - `f5` |
 | ~Material Design~ | `f001` - `f847` | `f500` - `fd46` | `f5` - `fd` |
 | Material Design | - | `f0001`-`f1af0` | `f00` - `f10` |
