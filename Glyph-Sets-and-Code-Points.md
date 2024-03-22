@@ -13,7 +13,7 @@ _As of v3.1.0_
 
 ### Seti-UI + Custom
 * Based off of [Seti-UI] Icomoon with extra custom glyphs.
-* Code Point Ranges: `e5fa`-`e6b1`
+* Code Point Ranges: `e5fa`-`e6b2`
 * See on [cheat sheet](http://nerdfonts.com/?set=nf-custom-#cheat-sheet)
 
 ### [Devicons][vorillaz-devicons]
@@ -101,7 +101,7 @@ For comparison the [Private Use Areas](https://en.wikipedia.org/wiki/Unicode_blo
 | Powerline Extra | - | `e0cc` - `e0d4` | `e0` |
 | Font Awesome Extension | `e000` - `e0a9` | `e200` - `e2a9` | `e2` |
 | Weather Icons | `f000` - `f0eb` `*` | `e300` - `e3e3` | `e3` |
-| Seti-UI + Custom | - | `e5fa` - `e6b1` | `e6` |
+| Seti-UI + Custom | - | `e5fa` - `e6b2` | `e6` |
 | Devicons | `e600` - `e6c5` | `e700` - `e7c5` | `e7` |
 | Codicons | - | `ea60` - `ebeb` | `ea` - `eb` |
 | Font Awesome | - | `f000` - `f2e0` | `f0` - `f2` |
