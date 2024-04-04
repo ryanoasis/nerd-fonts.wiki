@@ -9,11 +9,11 @@
 
 # Glyph Sets
 
-_As of v3.1.0_
+_As of v3.2.0_
 
 ### Seti-UI + Custom
 * Based off of [Seti-UI] Icomoon with extra custom glyphs.
-* Code Point Ranges: `e5fa`-`e6b2`
+* Code Point Ranges: `e5fa`-`e6b5`
 * See on [cheat sheet](http://nerdfonts.com/?set=nf-custom-#cheat-sheet)
 
 ### [Devicons][vorillaz-devicons]
@@ -23,7 +23,7 @@ _As of v3.1.0_
 
 ### [Font Awesome][font-awesome]
 * The iconic font and CSS toolkit. / ([repo][font-awesome]) / ([website](http://fontawesome.io/))
-* Code Point Ranges: `f000`-`f2e0`
+* Code Point Ranges: `ed00`-`f2ff` (with a gap)
 * See on [cheat sheet](http://nerdfonts.com/?set=nf-fa-#cheat-sheet)
 
 ### [Font Awesome Extension][font-awesome-extension]
@@ -43,7 +43,7 @@ _As of v3.1.0_
 
 ### [Octicons][octicons]
 * GitHub's icons. / ([repo][octicons]) / ([website](https://octicons.github.com))
-* Code Point Ranges: `f400`-`f532`,`2665`,`26A1`
+* Code Point Ranges: `f400`-`f533`,`2665`,`26A1`
 * See on [cheat sheet](http://nerdfonts.com/?set=nf-oct-#cheat-sheet)
 
 ### [Powerline Symbols]
@@ -52,7 +52,7 @@ _As of v3.1.0_
 
 ### [Powerline Extra Symbols][ryanoasis-powerline-extra-symbols]
 * Provides extra Powerline separator glyphs and a column number glyph (CN). / ([repo][ryanoasis-powerline-extra-symbols])
-* Code Point Ranges: `e0a3`,`e0b4`-`e0c8`,`e0ca`,`e0cc`-`e0d4`
+* Code Point Ranges: `e0a3`,`e0b4`-`e0c8`,`e0ca`,`e0cc`-`e0d7`
 * See on [cheat sheet](http://nerdfonts.com/?set=nf-ple-#cheat-sheet)
 
 ### [IEC Power Symbols][website-iecpower]
@@ -62,7 +62,7 @@ _As of v3.1.0_
 
 ### [Font Logos][font-linux] (Formerly [Font Linux][font-linux])
 * Font-logos is an icon font containing logos of popular linux distributions and other open source software for inclusion in websites. / ([repo][font-linux])
-* Code Point Ranges: `f300`-`f372`
+* Code Point Ranges: `f300`-`f375`
 * See on [cheat sheet](http://nerdfonts.com/?set=nf-linux-#cheat-sheet)
 
 ### [Pomicons][gabrielelana-pomicons]
@@ -72,7 +72,7 @@ _As of v3.1.0_
 
 ### [Codicons][vscode-codicons]
 * The icon font for Visual Studio Code. / ([repo][vscode-codicons])
-* Code Point Ranges: `ea60`-`ebeb`
+* Code Point Ranges: `ea60`-`ec1e`
 * See on [cheat sheet](http://nerdfonts.com/?set=nf-code-#cheat-sheet)
 
 ### Additional sets
@@ -98,15 +98,16 @@ For comparison the [Private Use Areas](https://en.wikipedia.org/wiki/Unicode_blo
 | Powerline | - | `e0b0` - `e0b3` | `e0` |
 | Powerline Extra | - | `e0b4` - `e0c8` | `e0` |
 | Powerline Extra | - | `e0ca` | `e0` |
-| Powerline Extra | - | `e0cc` - `e0d4` | `e0` |
+| Powerline Extra | - | `e0cc` - `e0d7` | `e0` |
 | Font Awesome Extension | `e000` - `e0a9` | `e200` - `e2a9` | `e2` |
 | Weather Icons | `f000` - `f0eb` `*` | `e300` - `e3e3` | `e3` |
-| Seti-UI + Custom | - | `e5fa` - `e6b2` | `e6` |
+| Seti-UI + Custom | - | `e5fa` - `e6b5` | `e6` |
 | Devicons | `e600` - `e6c5` | `e700` - `e7c5` | `e7` |
-| Codicons | - | `ea60` - `ebeb` | `ea` - `eb` |
-| Font Awesome | - | `f000` - `f2e0` | `f0` - `f2` |
+| Codicons | - | `ea60` - `ec1e` | `ea` - `eb` |
+| Font Awesome | - | `ed00` - `efc1` | `ed` - `ef` |
+| Font Awesome | - | `f000` - `f2ff` | `f0` - `f2` |
 | Font Logos | - | `f300` - `f372` | `f3` |
-| Octicons | `f000` - `f305` `*` | `f400` - `f532` | `f4` - `f5` |
+| Octicons | `f000` - `f305` `*` | `f400` - `f533` | `f4` - `f5` |
 | ~Material Design~ | `f001` - `f847` | `f500` - `fd46` | `f5` - `fd` |
 | Material Design | - | `f0001`-`f1af0` | `f00` - `f10` |
 
