@@ -32,7 +32,7 @@ Code Point Ranges: `e200`-`e2a9`
 Code Point Ranges: `f0001`-`f1af0`
 
 ### Weather
-215 Weather Themed Icons and CSS. ([repo][font-weather] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-weather-))
+215 Weather Themed Icons and CSS. ([repo][font-weather] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-weather-))<br>
 Code Point Ranges: `e300`-`e3e3`
 
 ### Octicons
