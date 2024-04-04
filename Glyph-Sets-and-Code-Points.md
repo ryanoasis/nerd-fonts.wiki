@@ -12,68 +12,56 @@
 _As of v3.2.0_
 
 ### Seti-UI + Custom
-* Based off of [Seti-UI] Icomoon with extra custom glyphs.
-* Code Point Ranges: `e5fa`-`e6b5`
-* See on [cheat sheet](http://nerdfonts.com/?set=nf-custom-#cheat-sheet)
+Based off of [Seti-UI] Icomoon with extra custom glyphs. ([on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-custom-))<br>
+Code Point Ranges: `e5fa`-`e6b5`
 
-### [Devicons][vorillaz-devicons]
-* An iconic font made for developers, code jedis, ninjas, HTTPsters, evangelists and nerds(sic). / ([repo][vorillaz-devicons]) / ([website](https://vorillaz.github.io/devicons/))
-* Code Point Ranges: `e700`-`e7c5`
-* See on [cheat sheet](http://nerdfonts.com/?set=nf-dev-#cheat-sheet)
+### Devicons
+An iconic font made for developers, code jedis, ninjas, HTTPsters, evangelists and nerds(sic). ([repo][vorillaz-devicons] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-dev-))<br>
+Code Point Ranges: `e700`-`e7c5`
 
-### [Font Awesome][font-awesome]
-* The iconic font and CSS toolkit. / ([repo][font-awesome]) / ([website](http://fontawesome.io/))
-* Code Point Ranges: `ed00`-`f2ff` (with a gap)
-* See on [cheat sheet](http://nerdfonts.com/?set=nf-fa-#cheat-sheet)
+### Font Awesome
+The iconic font and CSS toolkit. ([repo][font-awesome] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-fa-))<br>
+Code Point Ranges: `ed00`-`f2ff` (with a gap)
 
-### [Font Awesome Extension][font-awesome-extension]
-* Simple Font Awesome Extension. / ([repo][font-awesome-extension]) / ([website](https://andrelzgava.github.io/font-awesome-extension/))
-* Code Point Ranges: `e200`-`e2a9`
-* See on [cheat sheet](http://nerdfonts.com/?set=nf-fae-#cheat-sheet)
+### Font Awesome Extension
+Simple Font Awesome Extension. ([repo][font-awesome-extension] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-fae-))<br>
+Code Point Ranges: `e200`-`e2a9`
 
-### [Material Design Icons][font-material-design-icons]
-* 6000+ Material Design Icons from the Community. / ([repo][font-material-design-icons]) / ([website](https://materialdesignicons.com/))
-* Code Point Ranges: `f0001`-`f1af0`
-* See on [cheat sheet](http://nerdfonts.com/?set=nf-md-#cheat-sheet)
+### Material Design Icons
+6000+ Material Design Icons from the Community. ([repo][font-material-design-icons] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-md-))<br>
+Code Point Ranges: `f0001`-`f1af0`
 
-### [Weather][font-weather]
-* 215 Weather Themed Icons and CSS. / ([repo][font-weather]) / (website is now dead)
-* Code Point Ranges: `e300`-`e3e3`
-* See on [cheat sheet](http://nerdfonts.com/?set=nf-weather-#cheat-sheet)
+### Weather
+215 Weather Themed Icons and CSS. ([repo][font-weather] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-weather-))
+Code Point Ranges: `e300`-`e3e3`
 
-### [Octicons][octicons]
-* GitHub's icons. / ([repo][octicons]) / ([website](https://octicons.github.com))
-* Code Point Ranges: `f400`-`f533`,`2665`,`26A1`
-* See on [cheat sheet](http://nerdfonts.com/?set=nf-oct-#cheat-sheet)
+### Octicons
+GitHub's icons. ([repo][octicons] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-oct-))<br>
+Code Point Ranges: `f400`-`f533`,`2665`,`26A1`
 
-### [Powerline Symbols]
-* Powerline glyphs.
-* Code Point Ranges: `e0a0`-`e0a2`,`e0b0`-`e0b3`
+### Powerline Symbols
+Powerline glyphs. ([on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-pl-))<br>
+Code Point Ranges: `e0a0`-`e0a2`,`e0b0`-`e0b3`
 
-### [Powerline Extra Symbols][ryanoasis-powerline-extra-symbols]
-* Provides extra Powerline separator glyphs and a column number glyph (CN). / ([repo][ryanoasis-powerline-extra-symbols])
-* Code Point Ranges: `e0a3`,`e0b4`-`e0c8`,`e0ca`,`e0cc`-`e0d7`
-* See on [cheat sheet](http://nerdfonts.com/?set=nf-ple-#cheat-sheet)
+### Powerline Extra Symbols
+Provides extra Powerline separator glyphs and a column number glyph (CN). ([repo][ryanoasis-powerline-extra-symbols] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-ple-))<br>
+Code Point Ranges: `e0a3`,`e0b4`-`e0c8`,`e0ca`,`e0cc`-`e0d7`
 
-### [IEC Power Symbols][website-iecpower]
-* Adding new characters into Unicode / ([website][website-iecpower])
-* Code Point Ranges: `23fb`-`23fe`,`2b58`
-* See on [cheat sheet](http://nerdfonts.com/?set=nf-iec-#cheat-sheet)
+### IEC Power Symbols
+Adding new characters into Unicode ([website][website-iecpower] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-iec-))<br>
+Code Point Ranges: `23fb`-`23fe`,`2b58`
 
-### [Font Logos][font-linux] (Formerly [Font Linux][font-linux])
-* Font-logos is an icon font containing logos of popular linux distributions and other open source software for inclusion in websites. / ([repo][font-linux])
-* Code Point Ranges: `f300`-`f375`
-* See on [cheat sheet](http://nerdfonts.com/?set=nf-linux-#cheat-sheet)
+### Font Logos
+Font-logos is an icon font containing logos of popular linux distributions and other open source software. ([repo][font-linux] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-linux-))<br>
+Code Point Ranges: `f300`-`f375`
 
-### [Pomicons][gabrielelana-pomicons]
-* 8 symbols for the ["Pomodoro Technique"®](https://cirillocompany.de/pages/pomodoro-technique). / ([repo][gabrielelana-pomicons])
-* Code Point Ranges: `e000`-`e00a`
-* See on [cheat sheet](http://nerdfonts.com/?set=nf-pom-#cheat-sheet)
+### Pomicons
+8 symbols for the ["Pomodoro Technique"®](https://cirillocompany.de/pages/pomodoro-technique). ([repo][gabrielelana-pomicons] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-pom-))<br>
+Code Point Ranges: `e000`-`e00a`
 
-### [Codicons][vscode-codicons]
-* The icon font for Visual Studio Code. / ([repo][vscode-codicons])
-* Code Point Ranges: `ea60`-`ec1e`
-* See on [cheat sheet](http://nerdfonts.com/?set=nf-code-#cheat-sheet)
+### Codicons
+The icon font for Visual Studio Code. ([repo][vscode-codicons] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-code-))<br>
+Code Point Ranges: `ea60`-`ec1e`
 
 ### Additional sets
 * Heavy Angle Brackets (`e276c`-`2771`)
