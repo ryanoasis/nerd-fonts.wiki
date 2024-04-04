@@ -2,7 +2,7 @@
 	<img src="https://raw.githubusercontent.com/ryanoasis/nerd-fonts/HEAD/images/nerd-fonts-logo.svg?sanitize=true" alt="Nerd Fonts" />
 </h1>
 
-:mag: :mag: You can now search for glyphs easily on [NerdFonts.com][Cheat Sheet] via the [Cheat Sheet][]
+:mag: :mag: You can search for glyphs easily on [NerdFonts.com][nf] via [Cheat Sheet][Cheat Sheet]
 
 ---
 
@@ -129,5 +129,6 @@ Website References
 -->
 
 [website-iecpower]:https://unicodepowersymbol.com/
-[Cheat Sheet]:https://nerdfonts.com/#cheat-sheet
+[nf]:https://nerdfonts.com
+[Cheat Sheet]:https://nerdfonts.com/cheat-sheet
 [stickers]:https://www.redbubble.com/people/ryanoasis/works/30764810-nerd-fonts-iconic-font-aggregator
