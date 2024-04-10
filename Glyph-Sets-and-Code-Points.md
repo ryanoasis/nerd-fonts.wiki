@@ -64,7 +64,7 @@ The icon font for Visual Studio Code. ([repo][vscode-codicons] | [on cheat sheet
 Code Point Ranges: `ea60`-`ec1e`
 
 ### Additional sets
-* Heavy Angle Brackets (`e276c`-`2771`)
+* Heavy Angle Brackets (`276c`-`2771`)
 * Box Drawing (`2500`-`259f`)
 
 # Overview
@@ -92,8 +92,8 @@ For comparison the [Private Use Areas](https://en.wikipedia.org/wiki/Unicode_blo
 | Seti-UI + Custom | - | `e5fa` - `e6b5` | `e6` |
 | Devicons | `e600` - `e6c5` | `e700` - `e7c5` | `e7` |
 | Codicons | - | `ea60` - `ec1e` | `ea` - `eb` |
-| Font Awesome | - | `ed00` - `efc1` | `ed` - `ef` |
-| Font Awesome | - | `f000` - `f2ff` | `f0` - `f2` |
+| Font Awesome | `f300` - `f8ff` `*` | `ed00` - `efc1` | `ed` - `ef` |
+| Font Awesome | - `*` | `f000` - `f2ff` | `f0` - `f2` |
 | Font Logos | - | `f300` - `f372` | `f3` |
 | Octicons | `f000` - `f305` `*` | `f400` - `f533` | `f4` - `f5` |
 | ~Material Design~ | `f001` - `f847` | `f500` - `fd46` | `f5` - `fd` |
