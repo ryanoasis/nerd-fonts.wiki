@@ -32,11 +32,11 @@ see: [Reporting Issues](wiki/reporting-issues)
 
 ### TL;DR
 
-* Pick your font family and then select from the `'complete'` directory.
-  * If you are on Windows pick a font with the `'Windows Compatible'` suffix.
-    * This includes specific tweaks to ensure the font works on Windows, in particular monospace identification and font name length limitations
-  * If you are limited to monospaced fonts (because of your terminal, etc) then pick a font with the `'Mono'` suffix.
-    * This denotes that the Nerd Font glyphs will be monospaced not necessarily that the entire font will be monospaced
+* Pick your font family:
+
+  *  If you are limited to monospaced fonts (because of your terminal, etc) then pick a font with Nerd Font Mono (or NFM).
+  *  If you want to have bigger icons (usually around 1.5 normal letters wide) pick a font without Mono i.e. Nerd Font (or NF). Most terminals support this, but ymmv.
+  *  If you work in a proportional context (GUI elements or edit a presentation etc) pick a font with Nerd Font Propo (or NFP).
 
 ### Explanation
 
@@ -44,14 +44,13 @@ Once you narrow down your font choice of family (`Droid Sans`, `Inconsolata`, et
 
 #### `Option 1: Download already patched font`
 
- * download an already patched font from the `complete` folder
-   * This is most likely the one you want. It includes **all** of the glyphs from all of the glyph sets. Only caution here is that some fonts have glyphs in the _same_ code point so to include everything some had to be moved to alternate code points.
+For a stable version download a font package from the [release page](https://github.com/ryanoasis/nerd-fonts/releases)
 
 #### `Option 2: Patch your own font`
 
- * patch your own variations with the various options provided by the font patcher (see each font's readme for full list of combinations available)
-   * This is the option you want if the font you use is _not_ already included or you want maximum control of what's included
-   * This contains a list of _all permutations_ of the various glyphs. E.g. You want the font with only [Octicons][octicons] or you want the font with just [Font Awesome][font-awesome] and [Devicons][vorillaz-devicons]. The goal is to provide every combination possible in this folder.
+Patch your own variations with the various options provided by the font patcher (e.g. not include all symbols for smaller font size)
+
+This is the option you want if the font you use is _not_ already included or you want maximum control of what's included
 
 ## How do I use glyphs in my terminal?
 
