@@ -102,6 +102,7 @@ For comparison the [Private Use Areas](https://en.wikipedia.org/wiki/Unicode_blo
 
 
 _`*`: Original has unused codepoints in the range that we remove._
+
 _`**`: Codepoints `EE00` to `EE0B` are not used, they are occupied by the progress indicators._
 
 <!--
