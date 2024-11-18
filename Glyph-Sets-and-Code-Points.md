@@ -9,19 +9,19 @@
 
 # Glyph Sets
 
-_As of v3.2.0_
+_As of v3.3.0_
 
 ### Seti-UI + Custom
 Based off of [Seti-UI] Icomoon with extra custom glyphs. ([on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-custom-))<br>
-Code Point Ranges: `e5fa`-`e6b5`
+Code Point Ranges: `e5fa`-`e6b7`
 
 ### Devicons
 An iconic font made for developers, code jedis, ninjas, HTTPsters, evangelists and nerds(sic). ([repo][vorillaz-devicons] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-dev-))<br>
-Code Point Ranges: `e700`-`e7c5`
+Code Point Ranges: `e700`-`e8ef`
 
 ### Font Awesome
 The iconic font and CSS toolkit. ([repo][font-awesome] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-fa-))<br>
-Code Point Ranges: `ed00`-`f2ff` (with a gap)
+Code Point Ranges: `ed00`-`f2ff` (with two gaps)
 
 ### Font Awesome Extension
 Simple Font Awesome Extension. ([repo][font-awesome-extension] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-fae-))<br>
@@ -53,7 +53,7 @@ Code Point Ranges: `23fb`-`23fe`,`2b58`
 
 ### Font Logos
 Font-logos is an icon font containing logos of popular linux distributions and other open source software. ([repo][font-linux] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-linux-))<br>
-Code Point Ranges: `f300`-`f375`
+Code Point Ranges: `f300`-`f381`
 
 ### Pomicons
 8 symbols for the ["Pomodoro Technique"®](https://cirillocompany.de/pages/pomodoro-technique). ([repo][gabrielelana-pomicons] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-pom-))<br>
@@ -66,6 +66,7 @@ Code Point Ranges: `ea60`-`ec1e`
 ### Additional sets
 * Heavy Angle Brackets (`276c`-`2771`)
 * Box Drawing (`2500`-`259f`)
+* Progress (`ee00` - `ee0b`)
 
 # Overview
 
@@ -89,18 +90,19 @@ For comparison the [Private Use Areas](https://en.wikipedia.org/wiki/Unicode_blo
 | Powerline Extra | - | `e0cc` - `e0d7` | `e0` |
 | Font Awesome Extension | `e000` - `e0a9` | `e200` - `e2a9` | `e2` |
 | Weather Icons | `f000` - `f0eb` `*` | `e300` - `e3e3` | `e3` |
-| Seti-UI + Custom | - | `e5fa` - `e6b5` | `e6` |
-| Devicons | `e600` - `e6c5` | `e700` - `e7c5` | `e7` |
+| Seti-UI + Custom | - | `e5fa` - `e6b7` | `e6` |
+| Devicons | relocated | `e700` - `e8ef` | `e7` |
 | Codicons | - | `ea60` - `ec1e` | `ea` - `eb` |
-| Font Awesome | `f300` - `f8ff` `*` | `ed00` - `efc1` | `ed` - `ef` |
-| Font Awesome | - `*` | `f000` - `f2ff` | `f0` - `f2` |
-| Font Logos | - | `f300` - `f372` | `f3` |
+| Font Awesome | relocated | `ed00` - `efce` `**` | `ed` - `ef` |
+| Font Awesome | relocated | `f000` - `f2ff` | `f0` - `f2` |
+| Font Logos | - | `f300` - `f381` | `f3` |
 | Octicons | `f000` - `f305` `*` | `f400` - `f533` | `f4` - `f5` |
 | ~Material Design~ | `f001` - `f847` | `f500` - `fd46` | `f5` - `fd` |
 | Material Design | - | `f0001`-`f1af0` | `f00` - `f10` |
 
 
 _`*`: Original has unused codepoints in the range that we remove._
+_`**`: Codepoints `EE00` to `EE0B` are not used, they are occupied by the progress indicators._
 
 <!--
 Repo References
