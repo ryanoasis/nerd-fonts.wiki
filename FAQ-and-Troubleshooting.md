@@ -143,6 +143,12 @@ You can use the `LESSUTFCHARDEF` environment variable to specify the code points
 LESSUTFCHARDEF=e000-e8ff:p,f0001-fffff:p
 ```
 
+Depending on your terminal settings some icons may be shown using 2 cells and for these you need to add ranges with `:w` inplace of `:p` in LESSUTFCHARDEF.
+
+```bash
+LESSUTFCHARDEF=e000-e0af:w,e0a0-e0bf:p,e0c0-e8ff:w,f0001-fffff:w
+```
+
 [vim-devicons]:https://github.com/ryanoasis/vim-devicons
 [vorillaz-devicons]:http://vorillaz.github.io/devicons/
 [font-awesome]:https://github.com/FortAwesome/Font-Awesome
