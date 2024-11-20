@@ -14,8 +14,6 @@
 0. [Why do some of the fonts names appear incorrect or appear to have typos?](#why-do-some-of-the-fonts-names-appear-incorrect-or-appear-to-have-typos)
 0. [What do these acronym variations in the font name mean: `LG`, `L`, `M`, `S`, `DZ`, `SZ`?](#what-do-these-acronym-variations-in-the-font-name-mean-lg-l-m-s-dz-sz)
 0. [Why isn't my favorite font included (already patched)?](#why-isnt-my-favorite-font-included)
-0. [Error: munmap\_chunk(): invalid pointer](#munmap_chunk-invalid-pointer)
-0. [segmentation fault running patcher](#segmentation-fault-running-python-patcher)
 0. [Font patching debugging](#font-patching-debugging)
 
 ---
@@ -114,36 +112,21 @@ E.g.
 
 Most fonts you can freely modify on your own so feel free to try patching them on your own :)
 
-## munmap_chunk(): invalid pointer
+
+
+## Font patching debugging
 
 ### Issue
 
-`[Font Patcher Py3] Error in python3': munmap_chunk(): invalid pointer`
+The font you patched is looking having some issues.
 
-For the original details on the solution: [comment on #129][issue-129-1]
+### Solution
 
-Original Issue Reference: [`#129`][issue-129]
-
-### Solutions
-
-- `Option 1:` Downgrade Python to `3.5.2-3` and FontForge to `20161012-2` [`ref`][issue-129-a]
-- `Option 2:` Update to the latest FontForge version (issue has been fixed in recent versions) [`ref`][issue-129-b]
-- `Option 3:` Install `aur/python35` instead of downgrading Python [`ref`][issue-129-c]
-
-## segmentation fault running python patcher
-
-### Issue
-
-`segmentation fault`
-
-For the original details on the solution: [comment on #8][issue-8-1]
-
-Original Issue Reference: [`#8`][issue-8]
-
-### Solutions
-
-- `Option 1:` Update FontForge and/or Python 2.x on macOS (OSX)
-- `Option 2:` Patch font on Linux
+1. You did take a backup of your old patched font before patching it again, didn't you?
+1. Look at the output of `font-patcher` after adding `--debug 2`. Is there anything there that hints to the issue you are experiencing?
+1. Copy and paste (as text) the strange icon into a [unicode to codepoint converter](https://onlinetools.com/unicode/convert-unicode-to-code-points). Then, search which font provides the glyph for that codepoint `fc-list :charset=xxxx` with `xxxx` being the 4 digit hexadecimal codepoint you found from the above. This will tell you where the glyph is coming from.
+1. [nerdfix](https://github.com/loichyan/nerdfix) might be helpful. Although, fixing upstream is always better.
+1. Make sure that whatever is using the glyph has updated to the same version of Nerd Fonts that you are using. If not, they might be using deprecated glyph.
 
 [vim-devicons]:https://github.com/ryanoasis/vim-devicons
 [vorillaz-devicons]:http://vorillaz.github.io/devicons/
@@ -165,18 +148,3 @@ Original Issue Reference: [`#8`][issue-8]
 [issue-37]:https://github.com/ryanoasis/nerd-fonts/issues/37
 [issue-8]:https://github.com/ryanoasis/nerd-fonts/issues/8
 [issue-8-1]:https://github.com/ryanoasis/nerd-fonts/issues/8#issuecomment-106804334
-
-
-## Font patching debugging
-
-### Issue
-
-The font you patched is looking having some issues.
-
-### Solution
-
-1. You did take a backup of your old patched font before patching it again, didn't you?
-1. Look at the output of `font-patcher` after adding `--debug 2`. Is there anything there that hints to the issue you are experiencing?
-1. Copy and paste (as text) the strange icon into a [unicode to codepoint converter](https://onlinetools.com/unicode/convert-unicode-to-code-points). Then, search which font provides the glyph for that codepoint `fc-list :charset=xxxx` with `xxxx` being the 4 digit hexadecimal codepoint you found from the above. This will tell you where the glyph is coming from.
-1. [nerdfix](https://github.com/loichyan/nerdfix) might be helpful. Although, fixing upstream is always better.
-1. Make sure that whatever is using the glyph has updated to the same version of Nerd Fonts that you are using. If not, they might be using deprecated glyph.
