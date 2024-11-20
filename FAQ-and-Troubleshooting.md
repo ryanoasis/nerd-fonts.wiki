@@ -140,13 +140,13 @@ You are using the pager `less` (version 633 or above) and notice that Private Us
 You can use the `LESSUTFCHARDEF` environment variable to specify the code points for PUA characters. This can be done as follows:
 
 ```bash
-LESSUTFCHARDEF=e000-e8ff:p,f0001-fffff:p
+LESSUTFCHARDEF=e000-f8ff:p,f0001-fffff:p
 ```
 
 Depending on your terminal settings some icons may be shown using 2 "cells" and for these you need to add ranges with `:w` inplace of `:p` in `LESSUTFCHARDEF`.
 
 ```bash
-LESSUTFCHARDEF=e000-e0af:w,e0a0-e0bf:p,e0c0-e8ff:w,f0001-fffff:w
+LESSUTFCHARDEF=e000-e09f:w,e0a0-e0bf:p,e0c0-f8ff:w,f0001-fffff:w
 ```
 
 [vim-devicons]:https://github.com/ryanoasis/vim-devicons
