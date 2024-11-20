@@ -15,6 +15,7 @@
 0. [What do these acronym variations in the font name mean: `LG`, `L`, `M`, `S`, `DZ`, `SZ`?](#what-do-these-acronym-variations-in-the-font-name-mean-lg-l-m-s-dz-sz)
 0. [Why isn't my favorite font included (already patched)?](#why-isnt-my-favorite-font-included)
 0. [Font patching debugging](#font-patching-debugging)
+0. [Symbols not shown when I use `less`](#less-settings)
 
 ---
 
@@ -127,6 +128,20 @@ The font you patched is looking having some issues.
 1. Copy and paste (as text) the strange icon into a [unicode to codepoint converter](https://onlinetools.com/unicode/convert-unicode-to-code-points). Then, search which font provides the glyph for that codepoint `fc-list :charset=xxxx` with `xxxx` being the 4 digit hexadecimal codepoint you found from the above. This will tell you where the glyph is coming from.
 1. [nerdfix](https://github.com/loichyan/nerdfix) might be helpful. Although, fixing upstream is always better.
 1. Make sure that whatever is using the glyph has updated to the same version of Nerd Fonts that you are using. If not, they might be using deprecated glyph.
+
+## less settings
+
+### Issue
+
+You are using the pager `less` (version 633 or above) and notice that Private Use Area (PUA) characters from Nerd Fonts are not displaying.
+
+### Solution
+
+You can use the `LESSUTFCHARDEF` environment variable to specify the code points for PUA characters. This can be done as follows:
+
+```bash
+export LESSUTFCHARDEF=23fb-23fe:p,2665:p,26a1:p,2b58:p,e000-e00a:p,e0a0-e0a2:p,e0a3:p,e0b0-e0b3:p,e0b4-e0c8:p,e0ca:p,e0cc-e0d4:p,e200-e2a9:p,e300-e3e3:p,e5fa-e6a6:p,e700-e7c5:p,ea60-ebeb:p,f000-f2e0:p,f300-f32f:p,f400-f532:p,f500-fd46:p,f0001-f1af0:p
+```
 
 [vim-devicons]:https://github.com/ryanoasis/vim-devicons
 [vorillaz-devicons]:http://vorillaz.github.io/devicons/
