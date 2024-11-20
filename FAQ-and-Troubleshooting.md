@@ -140,15 +140,8 @@ You are using the pager `less` (version 633 or above) and notice that Private Us
 You can use the `LESSUTFCHARDEF` environment variable to specify the code points for PUA characters. This can be done as follows:
 
 ```bash
-LESSUTFCHARDEF=23fb-23fe:w,2665:w,2b58:w,e000-e00a:w,e0a0-e0a3:p,e0b0-e0bf:p,e0c0-e0c8:w,e0ca:w,e0cc-e0d7:w,e200-e2a9:w,e300-e3e3:w,e5fa-e6b5:w,e700-e7c5:w,ea60-ec1e:w,ed00-efce:w,f000-f2ff:w,f300-f375:w,f400-f533:w,f0001-f1af0:w
+LESSUTFCHARDEF=e000-e8ff:p,f0001-fffff:p
 ```
-
-Note that the ranges might get out of sync over time. To avoid constantly updating ranges you can just use this more clunky approach:
-```bash
-export LESS="-R"
-export LESSUTFBINFMT='*n%C'
-```
-
 
 [vim-devicons]:https://github.com/ryanoasis/vim-devicons
 [vorillaz-devicons]:http://vorillaz.github.io/devicons/
