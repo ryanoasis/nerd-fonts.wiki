@@ -2,18 +2,24 @@
 
 ![](https://github.com/ryanoasis/nerd-fonts/raw/master/images/nerd-fonts-patcher-logo.png)
 
-This explains the `font-patcher` command line options for version `v3.0.2-168 (4.7.2)`.
+This explains the `font-patcher` command line options for version `v3.4.0-5 (4.20.3)`.
 
 ```
-Nerd Fonts Patcher v3.0.2-168 (4.7.2) (ff 20230101)
-usage: font-patcher [-h] [-v] [-s] [--variable-width-glyphs] [--debug [{0,1,2,3}]] [-q] [--careful]
-                    [-ext EXTENSION] [-out OUTPUTDIR] [--makegroups [{-1,0,1,2,3,4,5,6}]] [-c]
-                    [--codicons] [--fontawesome] [--fontawesomeext] [--fontlogos] [--material]
-                    [--octicons] [--powersymbols] [--pomicons] [--powerline] [--powerlineextra]
-                    [--weather] [--boxdrawing] [--configfile CONFIGFILE] [--custom CUSTOM] [--dry]
-                    [--glyphdir GLYPHDIR] [--has-no-italic] [-l] [--metrics {HHEA,TYPO,WIN}]
-                    [--name FORCE_NAME] [--postprocess POSTPROCESS] [--removeligs]
-                    [--xavgcharwidth [XAVGWIDTH]] [--progressbars | --no-progressbars]
+Nerd Fonts Patcher v3.4.0-5 (4.20.3) (ff 20230101)
+usage: font-patcher [--careful] [--debug [{0,1,2,3}]] [--extension EXTENSION]
+                    [--help] [--makegroups [{-1,0,1,2,3,4,5,6}]] [--mono]
+                    [--outputdir OUTPUTDIR] [--quiet] [--single-width-glyphs]
+                    [--variable-width-glyphs] [--version] [--complete]
+                    [--codicons] [--fontawesome] [--fontawesomeext]
+                    [--fontlogos] [--material] [--octicons] [--pomicons]
+                    [--powerline] [--powerlineextra] [--powersymbols]
+                    [--weather] [--adjust-line-height] [--boxdrawing]
+                    [--cell CELLOPT] [--configfile CONFIGFILE]
+                    [--custom CUSTOM] [--dry] [--glyphdir GLYPHDIR]
+                    [--has-no-italic] [--metrics {HHEA,TYPO,WIN}]
+                    [--name FORCE_NAME] [--postprocess POSTPROCESS]
+                    [--removeligs] [--xavgcharwidth [XAVGWIDTH]]
+                    [--progressbars | --no-progressbars]
                     font
 ```
 Only the long form is listed here. Expand option to get full explanation.
@@ -45,17 +51,21 @@ so this is most useful for scripts that want to check the version rather than hu
 </details>
 
 <details><summary>
-<code>  --mono                  </code><i>Whether to generate the glyphs as single-width (Nerd Font Mono)</i>
+<code>  --mono                  </code><i>Create monospaced font, existing and added glyphs are single-width (implies --single-width-glyphs)</i>
 </summary>
-Create a truly monospaced font (<code>Nerd Font Mono</code>
+Create a truly monospaced font (<code>Nerd Font Mono</code>)
 That means that the added icons are also one (1) 'cell' wide which some people find too small.
 On the other hand these fonts work with all terminals because there are no problematic glyph sizes, all fits into the cells.
+<br/>
+It also forces all preexisting glyphs to live in the 'standard cell', whether the preexisting glyphs fit into the cell or not.
+Through this the chances are higher that the patched font will be detected as "monospaced font" by our system, and usually it is no
+problem (when you patch a font that is supposed-to-be monospaced but fails the same-advance-width criterion.
 <br/>
 Without any option a <code>Nerd Font</code> is created: Here the symbols are typically a bit wider than one cell (1.5 widths) to make
 them more readable. The 'advance width' is still one cell, so the next glyph will be printed on top of the
 right half of the symbol - you need to add a blank after any icon. A lot of executables and terminals can work with this.
 <br/>
-See also <code>variable-width-glyphs</code>
+See also <code>variable-width-glyphs</code>, <code>single-width-glyphs</code>
 </details>
 
 <details><summary>
@@ -69,6 +79,15 @@ icons than a <code>Nerd Font Mono</code> font. This is most useful for GUI conte
 Without any option a <code>Nerd Font</code> is created: Here the symbols are typically a bit wider than one cell (1.5 widths) to make
 them more readable. The 'advance width' is still one cell, so the next glyph will be printed on top of the
 right half of the symbol - you need to add a blank after any icon. A lot of executables and terminals can work with this.
+<br/>
+See also <code>mono</code>
+</details>
+
+<details><summary>
+<code>  --single-width-glyphs   </code><i>Whether to generate the glyphs as single-width not double-width (default is double-width) (Nerd Font Mono)</i>
+</summary>
+This creates a font alike <code>Nerd Font Mono</code> (the added icons are one (1) 'cell' wide, but it does not touch existing glyphs.
+The font is not forced to be monospaced throughout. This is useful when you want to keep some un-proportional features from to-be-patched upstream in the created font (like certain types of ligatures), but still want to have the Nerd Font icons just one 'cell' wide.
 <br/>
 See also <code>mono</code>
 </details>
@@ -237,6 +256,14 @@ See <a href="https://github.com/ryanoasis/nerd-fonts/wiki/Glyph-Sets-and-Code-Po
 #### Expert Options:
 
 <details><summary>
+<code>  --adjust-line-height    </code><i>Whether to adjust line heights (attempt to center powerline separators more evenly)</i>
+</summary>
+If the determined cell height is odd in design units it will be coerced to a even number by adding 1. Well, one design
+unit is usually 1/500th to 1/2000th of the full height, so you will hardly ever see any difference.
+Probably this option in completely useless and is only kept for historic reasons.
+</details>
+
+<details><summary>
 <code>  --boxdrawing            </code><i>Force patching in (over existing) box drawing glyphs</i>
 </summary>
 The box drawing glyphs (<code>2500</code> - <code>259f</code> are <b>not</b> patched in if the original font already has all
@@ -245,6 +272,14 @@ to get the same style for all Box glyphs.
 <br/>
 In some cases (e.g. when the determined cell size differs from the originally intended one) it can
 be better to do patch the Nerd Fonts Box set in, even if a complete set is already existing.
+</details>
+
+<details><summary>
+<code>  --cell CELLOPT          </code><i>Adjust or query the cell size, e.g. use <code>0:1000:-200:800</code> or <code>"?"</code></i>
+</summary>
+With this option you can specify/force the size of the 'cell' in case the automatic detection is not optimal. Give 4 numbers separated by colons like <code>0:1000:-200:800</code> where the values are X-min, X-max, Y-min, Y-max in EM-units.
+<br>
+You can also query the autodetected cell size of a certain font by passing just a question mark as <code>CELLOPT</code>. If your shell tries to interpret the <code>?</code> you might need to quote or escape it.
 </details>
 
 <details><summary>
@@ -283,13 +318,7 @@ applications use/expect fonts to be such a set-of-four. But some fonts have (onl
 in that case you want a 'Regular Oblique Bold Bold-Oblique' set and need to specify this option.
 </details>
 
-<details><summary>
-<code>  --adjust-line-height    </code><i>Whether to adjust line heights (attempt to center powerline separators more evenly)</i>
-</summary>
-If the determined cell height is odd in design units it will be coerced to a even number by adding 1. Well, one design
-unit is usually 1/500th to 1/2000th of the full height, so you will hardly ever see any difference.
-Probably this option in completely useless and is only kept for historic reasons.
-</details>
+
 
 <details><summary>
 <code>  --metrics METRIC        </code><i>Select vertical metrics source (for problematic cases)</i>
@@ -320,7 +349,7 @@ hint the patched font, but that should not be necessary anymore.
 </details>
 
 <details><summary>
-<code>  --removeligs            </code><i>Removes ligatures specificed in JSON configuration file (needs --configfile)</i>
+<code>  --removeligs            </code><i>Removes ligatures specificed in configuration file (needs --configfile)</i>
 </summary>
 This does not automatically remove all ligatures! Instead it removes some tables from the font, which need to
 be specified in a config file. Removing tables can break the font in various ways, be careful.
