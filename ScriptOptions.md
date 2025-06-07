@@ -337,7 +337,7 @@ script tries to guess which is best.
 If the naming of the patched font is unsatisfactory you can specify the naming source here (the FullName,
 the PostscriptName, or try parsinging the filename).
 <br/>
-If all fails you can specify a free string here that is used as naming source and parsed. To get complete control over the naming the usual "Nerd Font" suffix is not added to the name in the free string case.
+If all fails you can specify a free string here that is used as naming source and parsed. That name is best given in Postscript style with a dash, i.e. <code>FamilyName-StyleWeight</code> (e.g. <code>MysticFont-Regular</code>). To get complete control over the naming the usual "Nerd Font" suffix is not added to the name in the free string case.
 </details>
 
 <details><summary>
