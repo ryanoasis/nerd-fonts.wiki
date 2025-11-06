@@ -45,7 +45,7 @@ Code Point Ranges: `e0a0`-`e0a2`,`e0b0`-`e0b3`
 
 ### Powerline Extra Symbols
 Provides extra Powerline separator glyphs and a column number glyph (CN). ([repo][ryanoasis-powerline-extra-symbols] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-ple-))<br>
-Code Point Ranges: `e0a3`,`e0b4`-`e0c8`,`e0ca`,`e0cc`-`e0d7`
+Code Point Ranges: `e0a3`,`e0b4`-`e0c8`,`e0ca`,`e0cc`-`e0d7`, `2630`
 
 ### IEC Power Symbols
 Adding new characters into Unicode ([website][website-iecpower] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-iec-))<br>
@@ -64,6 +64,7 @@ The icon font for Visual Studio Code. ([repo][vscode-codicons] | [on cheat sheet
 Code Point Ranges: `ea60`-`ec1e`
 
 ### Additional sets
+These sets are automatically selected, sometimes.
 * Heavy Angle Brackets (`276c`-`2771`)
 * Box Drawing (`2500`-`259f`)
 * Progress (`ee00` - `ee0b`)
@@ -78,8 +79,11 @@ For comparison the [Private Use Areas](https://en.wikipedia.org/wiki/Unicode_blo
 | Glyph Set | original if different | location in Nerd Font | rough area |
 |---|---|---|---|
 | IEC Power Symbols | - | `23fb` - `23fe` | `23` |
+| Box Drawing | - | `2500` - `259f` | `25` |
+| Powerline Extra | - | `2630` | `26` |
 | Octicons | - | `2665` | `26` |
 | Octicons | - | `26a1` | `26` |
+| Heavy Angle Brackets | - | `276c` - `2771` | `27` |
 | IEC Power Symbols | - | `2b58` | `2b` |
 | Pomicons | - | `e000` - `e00a` | `e0` |
 | Powerline | - | `e0a0` - `e0a2` | `e0` |
@@ -94,6 +98,7 @@ For comparison the [Private Use Areas](https://en.wikipedia.org/wiki/Unicode_blo
 | Devicons | relocated | `e700` - `e8ef` | `e7` |
 | Codicons | - | `ea60` - `ec1e` | `ea` - `eb` |
 | Font Awesome | relocated | `ed00` - `efce` `**` | `ed` - `ef` |
+| Progress | - | `ee00` - `ee0b` | `ee` |
 | Font Awesome | relocated | `f000` - `f2ff` | `f0` - `f2` |
 | Font Logos | - | `f300` - `f381` | `f3` |
 | Octicons | `f000` - `f305` `*` | `f400` - `f533` | `f4` - `f5` |
