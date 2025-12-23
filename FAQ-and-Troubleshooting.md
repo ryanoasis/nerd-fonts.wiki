@@ -129,7 +129,7 @@ The font you patched is looking having some issues.
 1. [nerdfix](https://github.com/loichyan/nerdfix) might be helpful. Although, fixing upstream is always better.
 1. Make sure that whatever is using the glyph has updated to the same version of Nerd Fonts that you are using. If not, they might be using deprecated glyph.
 
-## less settings
+## `less settings`
 
 ### Issue
 
