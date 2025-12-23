@@ -110,6 +110,10 @@ _`*`: Original has unused codepoints in the range that we remove._
 
 _`**`: Codepoints `EE00` to `EE0B` are not used, they are occupied by the progress indicators._
 
+> [!TIP]
+> `less` users: read [this message](https://github.com/ryanoasis/nerd-fonts/wiki/FAQ-and-Troubleshooting#less-settings) about codepoints and the `LESSUTFCHARDEF` variable.
+(And update `LESSUTFCHARDEF`'s value when the codepoints change.)
+
 <!--
 Repo References
 -->
