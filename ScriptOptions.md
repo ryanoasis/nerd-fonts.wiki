@@ -5,21 +5,21 @@
 This explains the `font-patcher` command line options for version `v3.4.0-5 (4.20.3)`.
 
 ```
-Nerd Fonts Patcher v3.4.0-5 (4.20.3) (ff 20230101)
+Nerd Fonts Patcher v3.5.0-16 (4.27.2) (ff 20230101)
 usage: font-patcher [--careful] [--debug [{0,1,2,3}]] [--extension EXTENSION]
                     [--help] [--makegroups [{-1,0,1,2,3,4,5,6}]] [--mono]
                     [--outputdir OUTPUTDIR] [--quiet] [--single-width-glyphs]
-                    [--variable-width-glyphs] [--version] [--complete]
-                    [--codicons] [--fontawesome] [--fontawesomeext]
-                    [--fontlogos] [--material] [--octicons] [--pomicons]
-                    [--powerline] [--powerlineextra] [--powersymbols]
-                    [--weather] [--adjust-line-height] [--boxdrawing]
-                    [--cell CELLOPT] [--configfile CONFIGFILE]
-                    [--custom CUSTOM] [--dry] [--glyphdir GLYPHDIR]
+                    [--variable-width-glyphs] [--version]
+                    [--braille [{rectangle,circle,gapless}]] [--complete]
+                    [--codicons] [--fontawesome] [--fontawesomeext] [--fontlogos]
+                    [--material] [--octicons] [--pomicons] [--powerline]
+                    [--powerlineextra] [--powersymbols] [--weather]
+                    [--adjust-line-height] [--boxdrawing] [--cell CELLOPT]
+                    [--configfile CONFIGFILE] [--custom CUSTOM] [--dry]
+                    [--experimental EXPERIMENTAL] [--glyphdir GLYPHDIR]
                     [--has-no-italic] [--metrics {HHEA,TYPO,WIN}]
-                    [--name FORCE_NAME] [--postprocess POSTPROCESS]
-                    [--removeligs] [--xavgcharwidth [XAVGWIDTH]]
-                    [--progressbars | --no-progressbars]
+                    [--name FORCE_NAME] [--postprocess POSTPROCESS] [--removeligs]
+                    [--xavgcharwidth [XAVGWIDTH]] [--progressbars | --no-progressbars]
                     font
 ```
 Only the long form is listed here. Expand option to get full explanation.
@@ -168,6 +168,14 @@ Patch in all sets...
 </details>
 
 <details><summary>
+<code>  --braille STYLE         </code><i>Add all Braille glyphs in your favorute style</i>
+</summary>
+Select between <code>rectangle</code>, <code>circle</code>, or <code>gapless</code>.<br/>
+The <code>--complete</code> defaults to <code>rectangle</code> but you
+can override this here.
+</details>
+
+<details><summary>
 <code>  --codicons              </code><i>Add Codicons Glyphs</i>
 </summary>
 Patch in this set: <a href="https://github.com/microsoft/vscode-codicons">https://github.com/microsoft/vscode-codicons</a>
@@ -304,6 +312,16 @@ This generated most of the warning messages a real run would without producing a
 </details>
 
 <details><summary>
+<code>  --experimental OPTION     </code><i>Enable an experimental / unstable feature</i>
+</summary>
+Some options are so special or obscure that we do not know yet if we want to keep them.
+These are hidden here. Try <code>--experimental help</code> to see all currently available
+experiments. The description points you to a pull request (PR) where that feature is
+discussed.<br/>
+Note that the options might be dropped without notice in the future.
+</details>
+
+<details><summary>
 <code>  --glyphdir GLYPHDIR     </code><i>Path to glyphs to be used for patching</i>
 </summary>
 The icon set font files are expected to be in some specific directory relative to the script file.
@@ -317,8 +335,6 @@ The <code>font-patcher</code> tries to generate RIBBI sets of fonts. RIBBI means
 applications use/expect fonts to be such a set-of-four. But some fonts have (only) Oblique instead of Italic -
 in that case you want a 'Regular Oblique Bold Bold-Oblique' set and need to specify this option.
 </details>
-
-
 
 <details><summary>
 <code>  --metrics METRIC        </code><i>Select vertical metrics source (for problematic cases)</i>
