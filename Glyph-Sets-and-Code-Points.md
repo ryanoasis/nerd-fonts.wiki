@@ -9,15 +9,15 @@
 
 # Glyph Sets
 
-_As of v3.3.0_
+_As of v3.5.0_
 
 ### Seti-UI + Custom
 Based off of [Seti-UI] Icomoon with extra custom glyphs. ([on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-custom-))<br>
-Code Point Ranges: `e5fa`-`e6b7`
+Code Point Ranges: `e5fa`-`e6bb`
 
 ### Devicons
 An iconic font made for developers, code jedis, ninjas, HTTPsters, evangelists and nerds(sic). ([repo][vorillaz-devicons] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-dev-))<br>
-Code Point Ranges: `e700`-`e8ef`
+Code Point Ranges: `e700`-`e958`
 
 ### Font Awesome
 The iconic font and CSS toolkit. ([repo][font-awesome] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-fa-))<br>
@@ -53,21 +53,22 @@ Code Point Ranges: `23fb`-`23fe`,`2b58`
 
 ### Font Logos
 Font-logos is an icon font containing logos of popular linux distributions and other open source software. ([repo][font-linux] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-linux-))<br>
-Code Point Ranges: `f300`-`f381`
+Code Point Ranges: `f300`-`f385`
 
 ### Pomicons
-8 symbols for the ["Pomodoro Technique"®](https://cirillocompany.de/pages/pomodoro-technique). ([repo][gabrielelana-pomicons] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-pom-))<br>
+11 symbols for the ["Pomodoro Technique"®](https://cirillocompany.de/pages/pomodoro-technique). ([repo][gabrielelana-pomicons] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-pom-))<br>
 Code Point Ranges: `e000`-`e00a`
 
 ### Codicons
 The icon font for Visual Studio Code. ([repo][vscode-codicons] | [on cheat sheet](https://nerdfonts.com/cheat-sheet?q=nf-code-))<br>
-Code Point Ranges: `ea60`-`ec1e`
+Code Point Ranges: `ea60`-`ec84`
 
 ### Additional sets
 These sets are automatically selected, sometimes.
 * Heavy Angle Brackets (`276c`-`2771`)
 * Box Drawing (`2500`-`259f`)
 * Progress (`ee00` - `ee0b`)
+* Braille (`2800` - `28ff`)
 
 # Overview
 
@@ -84,6 +85,7 @@ For comparison the [Private Use Areas](https://en.wikipedia.org/wiki/Unicode_blo
 | Octicons | - | `2665` | `26` |
 | Octicons | - | `26a1` | `26` |
 | Heavy Angle Brackets | - | `276c` - `2771` | `27` |
+| Braille | - | `2800` - `28ff` | `28` |
 | IEC Power Symbols | - | `2b58` | `2b` |
 | Pomicons | - | `e000` - `e00a` | `e0` |
 | Powerline | - | `e0a0` - `e0a2` | `e0` |
@@ -94,13 +96,13 @@ For comparison the [Private Use Areas](https://en.wikipedia.org/wiki/Unicode_blo
 | Powerline Extra | - | `e0cc` - `e0d7` | `e0` |
 | Font Awesome Extension | `e000` - `e0a9` | `e200` - `e2a9` | `e2` |
 | Weather Icons | `f000` - `f0eb` `*` | `e300` - `e3e3` | `e3` |
-| Seti-UI + Custom | - | `e5fa` - `e6b7` | `e6` |
-| Devicons | relocated | `e700` - `e8ef` | `e7` |
-| Codicons | - | `ea60` - `ec1e` | `ea` - `eb` |
+| Seti-UI + Custom | - | `e5fa` - `e6bb` | `e6` |
+| Devicons | relocated | `e700` - `e958` | `e7` - `e8` |
+| Codicons | - | `ea60` - `ec84` | `ea` - `ec` |
 | Font Awesome | relocated | `ed00` - `efce` `**` | `ed` - `ef` |
 | Progress | - | `ee00` - `ee0b` | `ee` |
 | Font Awesome | relocated | `f000` - `f2ff` | `f0` - `f2` |
-| Font Logos | - | `f300` - `f381` | `f3` |
+| Font Logos | - | `f300` - `f384` | `f3` |
 | Octicons | `f000` - `f305` `*` | `f400` - `f533` | `f4` - `f5` |
 | ~Material Design~ | `f001` - `f847` | `f500` - `fd46` | `f5` - `fd` |
 | Material Design | - | `f0001`-`f1af0` | `f00` - `f10` |
