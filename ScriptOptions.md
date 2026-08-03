@@ -312,7 +312,7 @@ This generated most of the warning messages a real run would without producing a
 </details>
 
 <details><summary>
-<code>  --experimental OPTION     </code><i>Enable an experimental / unstable feature</i>
+<code>  --experimental OPTION   </code><i>Enable an experimental / unstable feature</i>
 </summary>
 Some options are so special or obscure that we do not know yet if we want to keep them.
 These are hidden here. Try <code>--experimental help</code> to see all currently available
